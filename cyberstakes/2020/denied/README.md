@@ -14,7 +14,7 @@ First, lets navigate to the site in a web browser:
 
 <br />
 
-![site](https://github.com/eesantiago/Writeups/blob/master/cyberstakes/2020/denied/screenshots/site.JPG)
+![site](screenshots/site.JPG)
 
 <br />
 
@@ -35,7 +35,7 @@ Now we navigate to the disallowed page, `/maintenance_foo_bar_deadbeef_12345.htm
 
 <br />
 
-![maintenance](https://github.com/eesantiago/Writeups/blob/master/cyberstakes/2020/denied/screenshots/maintenance.JPG)
+![maintenance](screenshots/maintenance.JPG)
 
 <br />
 

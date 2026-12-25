@@ -34,7 +34,7 @@ bless floppy.img
 
 <br />
 
-![bless](https://github.com/EESantiago/Writeups/blob/master/cyberstakes/2020/boot_master/screenshots/bless.png)
+![bless](screenshots/bless.png)
 
 <br />
 <br />
@@ -46,7 +46,7 @@ qemu-system-i386 floppy.img
 ```
 <br />
 
-![QEMU](https://github.com/EESantiago/Writeups/blob/master/cyberstakes/2020/boot_master/screenshots/QEMU.png)
+![QEMU](screenshots/QEMU.png)
 
 <br />
 <br />
