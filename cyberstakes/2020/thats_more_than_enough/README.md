@@ -12,11 +12,11 @@ First lets navigate to the JPEG Jammer in a web browser:
 ```
 http://challenge.acictf.com:54803/jammer
 ```
-![jammer](https://github.com/eesantiago/Writeups/blob/master/cyberstakes/2020/thats_more_than_enough/screenshots/jammer.JPG)
+![jammer](screenshots/jammer.JPG)
 
 <br />
 
-We can upload an [image](https://github.com/eesantiago/Writeups/blob/master/CyberStakes_2020/thats_more_than_enough/Capture-the-flag.jpg) to the JPEG Jammer and download the result.  I first used `binwalk` on both the original image and the jammed image to see what the difference was:
+We can upload an [image](Capture-the-flag.jpg) to the JPEG Jammer and download the result.  I first used `binwalk` on both the original image and the jammed image to see what the difference was:
 ```
 binwalk Capture-the-flag.jpg
 
@@ -66,7 +66,7 @@ dd if="jammed.jpg" bs=1 skip=85986 of="flag.jpg"
 
 flag.jpg:
 
-![flag](https://github.com/eesantiago/Writeups/blob/master/cyberstakes/2020/thats_more_than_enough/carve_flag.jpg)
+![flag](carve_flag.jpg)
 
 
 ## Flag: ACI{2d990186dca8384adb00fcbf4af}
